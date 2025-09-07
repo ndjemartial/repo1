@@ -1,0 +1,5 @@
+---
+- hosts: webservers
+  tasks:
+    - name: "Ping de base - Test de connectivité SSH"
+      ping:

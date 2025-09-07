@@ -1,0 +1,15 @@
+---
+- name: Créer un répertoire et un fichier
+  hosts: webservers
+  tasks:
+    - name: Créer le répertoire
+      file:
+        path: /tmp/mon_repertoire
+        state: directory
+        mode: '0755'
+
+    - name: Créer le fichier dans le répertoire
+      copy:
+        dest: /tmp/mon_repertoire/mon_fichier.txt
+        content: "Ceci est le contenu du fichier."
+        mode: '0644'
